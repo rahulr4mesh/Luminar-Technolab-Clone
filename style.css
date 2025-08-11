@@ -1,0 +1,606 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+::-webkit-scrollbar {
+  display: none;
+}
+#logo{
+    width: 280px;
+}
+/* ####################BUTTON####################### */
+/* From Uiverse.io by adeladel522 */ 
+.button {
+    margin-right: 10px;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+  /* box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2); */
+  padding-block: 0.9rem;
+  padding-inline: 1.25rem;
+  background: linear-gradient(to bottom, rgb(138, 33, 198), rgb(189, 43, 226));
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #ffff;
+  gap: 10px;
+  font-weight: bold;
+  border: none;
+  outline: none;
+  overflow: hidden;
+  font-size: 15px;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  transition: all 0.3s ease-in-out;
+}
+
+.button:hover {
+  transform: scale(1.05);
+  border-color: #fff9;
+  background: linear-gradient(to bottom, rgb(75, 32, 194), rgb(189, 43, 226));
+}
+
+.button:hover .icon {
+  transform: translate(4px);
+}
+
+.button:hover::before {
+  animation: shine 1.5s ease-out infinite;
+}
+
+.button::before {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100%;
+  background-image: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 30%,
+    rgba(255, 255, 255, 0.8),
+    rgba(255, 255, 255, 0) 70%
+  );
+  top: 0;
+  left: -100px;
+  opacity: 0.6;
+}
+
+@keyframes shine {
+  0% {
+    left: -100px;
+  }
+
+  60% {
+    left: 100%;
+  }
+
+  to {
+    left: 100%;
+  }
+}
+/* ############################ BUTTON ####################################### */
+
+#home{
+    color: rgb(177, 43, 226);
+}
+#n1 li a:hover{
+    color: rgb(177, 43, 226);
+}
+#landing{
+    margin-top: 19rem;
+
+}
+#pl{
+    width: 50px;
+    margin-left: 10rem;
+    margin-top: -3.5rem;
+    position: absolute;
+    animation-name: float;
+    animation: float 10s ease-in-out infinite, spin 20s ease infinite;
+}
+#al{
+    width: 30px;
+    position: absolute;
+    right: 10rem;
+    animation-name: float;
+    animation: float 10s ease-in-out infinite, spin 20s ease infinite;
+}
+
+    /* Floating animation */
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-30px);
+      }
+    }
+
+    /* Spinning animation */
+    @keyframes spin {
+      0% {
+        transform: rotate(0deg);transform: translateY(0);
+      }
+      20% {
+        transform: rotate(180deg);
+      }
+      40% {
+        transform: rotate(360deg);transform: translateY(-30px);
+      }
+      60% {
+        transform: rotate(180deg);transform: translateY(-60px);
+      }
+      80% {
+        transform: rotate(60deg);
+      }
+      100% {
+        transform: rotate(0deg);transform: translateY(0);
+      }
+    }
+  #h6{
+    background-color: rgb(223, 230, 246);
+    position: absolute;
+    border-radius: 5px;
+    margin-top: -3rem;
+     color: rgb(137, 31, 175);
+  }
+ 
+  #no1{
+    color: rgb(137, 31, 175);
+  }
+#bio h1{
+  color: rgb(0, 0, 86);
+  font-size: 3.5rem;
+  line-height: 3.4rem;
+}
+#graph{
+  width: 500px;
+  margin-left: -200px;
+  animation: graph 50s ease infinite ;
+  opacity: 50%;
+}
+@keyframes graph {
+  0% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(20px);
+  }
+  40% {
+    transform: rotate(60deg);
+  }
+  60% {
+    transform: translateX(50px);
+  }
+  80% {
+    transform: rotate(120deg);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+#jl{
+  width: 40px;
+  margin-left: 2.5rem;
+  /* rotate: 60deg; */
+  animation: js 10s ease infinite ;
+}
+@keyframes js {
+  0% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(60deg);transform: translateY(-30px);
+  }
+  40% {
+    transform: rotate(120deg);transform: translateY(-50px);
+  }
+  60% {
+    transform: rotate(180deg);
+  }
+  80% {
+    transform: rotate(240deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+#placements{
+  position: absolute;
+  margin-top: 4rem;
+  width: 10rem;
+}
+#tech{
+  position: absolute;
+  right: 0rem;
+  margin-top: 10rem;
+}
+#bnr{
+  height: 27rem;
+  background: linear-gradient(140deg,white 50%,rgba(211, 148, 234, 0.4) 90%,rgba(137, 31, 175,0) 300%);
+  backdrop-filter: blur(10px);
+}
+#rl{
+  width: 50px;
+  position: absolute;
+  margin-left: 33rem;
+  top: 35rem;
+  animation-name: float;
+    animation: float 10s ease-in-out infinite, spin 20s ease infinite;
+}
+#one{
+  margin-top: -3rem;
+  background-color: rgb(244, 242, 242);
+  border-bottom: 1px solid rgb(216, 216, 216);
+}
+#one img{
+  width: 15rem;
+  padding: 2rem;
+  opacity: 50%;
+  filter: grayscale(100%);
+  transition: 0.2s;
+}
+#one img:hover{
+  opacity: 100%;
+  filter: grayscale(0%);
+}
+#d-flex{
+  margin-left: 5rem;
+  font-size: 1rem;
+}
+#d-flex li{
+  margin: 0.5rem;
+  margin-left: 1rem;
+}
+/*-------------------------------------- From Uiverse.io by SachinKumar666 -------------------------------------------*/ 
+.card {
+  --card-bg: #ffffff;
+  --card-accent: #7c3aed;
+  --card-text: #1e293b;
+  --card-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+
+  width: 23rem;
+  height: 32rem;
+  background: var(--card-bg);
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: var(--card-shadow);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+}
+
+.card__shine {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0) 40%,
+    rgba(255, 255, 255, 0.8) 50%,
+    rgba(255, 255, 255, 0) 60%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.card__glow {
+  position: absolute;
+  inset: -10px;
+  background: radial-gradient(
+    circle at 50% 0%,
+    rgba(124, 58, 237, 0.5) 0%,
+    rgba(124, 58, 237, 0) 70%
+  );
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.card__content {
+  padding: 1.25em;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75em;
+  position: relative;
+  z-index: 2;
+}
+
+.card__badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #a50dc0;
+  color: white;
+  padding: 0.25em 0.5em;
+  border-radius: 999px;
+  font-size: 0.7em;
+  font-weight: 600;
+  transform: scale(0.8);
+  opacity: 0;
+  transition: all 0.4s ease 0.1s;
+}
+
+.card__image {
+  width: 20%;
+  height: 100%;
+  background: linear-gradient(45deg, #a78bfa, #8b5cf6);
+  border-radius: 12px;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+.card__image img{
+  border-radius: 10px;
+  width: 320px;
+  height: 12rem;
+  transition: 0.1s;
+}
+.card__image img:hover{
+  border-radius: 0px;
+}
+
+.card__image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+      circle at 30% 30%,
+      rgba(255, 255, 255, 0.1) 0%,
+      transparent 30%
+    ),
+    repeating-linear-gradient(
+      45deg,
+      rgba(139, 92, 246, 0.1) 0px,
+      rgba(139, 92, 246, 0.1) 2px,
+      transparent 2px,
+      transparent 4px
+    );
+  opacity: 0.5;
+}
+
+.card__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25em;
+}
+
+.card__title {
+  color: var(--card-text);
+  font-size: 1.3em;
+  margin: 0;
+  line-height: 1.6rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.card__description {
+  color: gold;
+  font-size: 1rem;
+  margin: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}
+
+.card__price {
+  color: var(--card-text);
+  font-size: 0.9em;
+  transition: all 0.3s ease;
+}
+
+.see__more{
+  text-align: center;
+  margin: 1.5rem;
+  font-weight: 700;
+  color: #474747;
+}
+.card__button {
+  width: 28px;
+  height: 28px;
+  background: var(--card-accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  transform: scale(0.9);
+}
+
+/* Hover Effects */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  border-color: rgba(124, 58, 237, 0.2);
+}
+
+.card:hover .card__shine {
+  opacity: 1;
+  animation: shine 3s infinite;
+}
+
+.card:hover .card__glow {
+  opacity: 1;
+}
+
+.card:hover .card__badge {
+  transform: scale(1);
+  opacity: 1;
+  z-index: 1;
+}
+
+.card:hover .card__image {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover .card__title {
+  color: var(--card-accent);
+  transform: translateX(2px);
+}
+
+.card:hover .card__description {
+  opacity: 1;
+  transform: translateX(2px);
+}
+
+.card:hover .card__price {
+  color: var(--card-accent);
+  transform: translateX(2px);
+}
+
+.card:hover .card__button {
+  transform: scale(1);
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.2);
+}
+
+.card:hover .card__button svg {
+  animation: pulse 1.5s infinite;
+}
+
+/* Active State */
+.card:active {
+  transform: translateY(-5px) scale(0.98);
+}
+
+/* Animations */
+@keyframes shine {
+  0% {
+    background-position: -100% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+/* --------------------3D Card----------------------- */
+/* From Uiverse.io by Cornerstone-04 */ 
+.cards2 {
+  margin-left: 15rem;
+  perspective: 500px;
+ 
+}
+
+.card2 {
+  width: 400px;
+  height: 500px;
+  background: url(./Images/blon.png);
+  background-size: contain;
+  border: none;
+  border-radius: 4px;
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: transform .5s;
+}
+
+.card2:hover {
+  transform: translateZ(0px) rotateX(0deg) rotateY(50deg);
+}
+
+.card_title2 {
+  margin-top: 2rem;
+  margin-right: 9REM;
+  color: gold;
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+  transition: all .5s;
+  font: 700 1rem monospace;
+}
+
+.card2:hover .card_title2 {
+  transform: translateZ(70px);
+  scale: 2;
+  text-shadow: gold;
+}
+#cake{
+  margin-top: 10rem;
+  margin-left: -13rem;
+  z-index: 1;
+  width: 17rem;
+  height: 17rem;
+  position: absolute;
+  transition: 0.5s;
+}
+.cake{
+  position: absolute;
+  margin-left: -9rem;
+  margin-top: 12rem;
+  transition: 0.4s;
+  
+}
+.cards2:hover #cake{
+  transform: translateZ(70px);
+  scale: 1.2;
+  filter: blur(2px);
+}
+.cards2:hover .cake{
+  transform: translateY(-180px);
+  scale: 1.4;
+  border-radius: 40px;
+}
+.cards2:hover {
+backdrop-filter: blur(10px);
+}
+#skew_bg{
+z-index: -1;
+margin-top: 10rem;
+left: 15rem;
+height: 30%;
+width: 10%;
+position: absolute;
+transition: 0.5s;
+overflow: hidden;
+}
+#skew:hover #skew_bg{
+rotate: 180deg;
+scale: 2;
+filter: blur(2px);
+}
+.fa-share-nodes{
+  background-color: rgb(194, 212, 227);
+  border-radius: 9999px;
+  padding: 0.6rem;
+  padding-right: 1.6rem;
+  margin-top: 1rem;
+  color: #a50dc0;
+}
+#footimg img{
+  width: 100px;
+  height: 90px;
+}
+#Resources li:hover{
+  color: #a50dc0;
+}
+#contact li:{
+padding-left: 1rem;
+}
+#contact li:hover{
+  background-color: rgb(67, 93, 136);
+}
